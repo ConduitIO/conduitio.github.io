@@ -2,8 +2,6 @@ name: "Update connectors' list"
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 8 * * 1'
 
 jobs:
   update-connectors-list:
